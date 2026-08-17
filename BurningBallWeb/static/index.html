@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050507">
+  <title>Burning Ball - 倾斜、滚动、燃爆气球</title>
+  <meta name="description" content="Burning Ball 是一款通过倾斜 iPhone 或 iPad 控制火球、燃爆彩色气球并挑战十二个关卡的解压小游戏。">
+  <link rel="icon" href="images/app-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="Burning Ball">
+        <img src="images/app-icon.png" alt="" class="brand-icon">
+        <span>Burning Ball</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#gameplay"><span class="cn">玩法</span><span class="en">Gameplay</span></a>
+        <a href="#levels"><span class="cn">关卡</span><span class="en">Levels</span></a>
+        <a href="#final-challenge"><span class="cn">最终挑战</span><span class="en">Final Challenge</span></a>
+        <a href="#faq"><span class="cn">常见问题</span><span class="en">FAQ</span></a>
+        <button class="lang-switch" type="button" data-lang-toggle>English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="cn">倾斜 · 滚动 · 燃爆</span><span class="en">Tilt · Roll · Burst</span></p>
+        <h1>Burning Ball</h1>
+        <p class="hero-slogan">
+          <span class="cn block">让火球滚起来，瞬间燃爆每一颗气球。</span>
+          <span class="en block">Set the fireball rolling. Burst every balloon in an instant.</span>
+        </p>
+        <p class="lead">
+          <span class="cn block">将 iPhone 或 iPad 水平朝上，轻轻倾斜设备控制火球。避开洞口与障碍，把关卡内所有彩色气球全部燃爆即可通关。</span>
+          <span class="en block">Hold your iPhone or iPad face-up and tilt gently to guide the fireball. Dodge holes and barriers, then burst every colorful balloon to clear the level.</span>
+        </p>
+        <div class="cta-row">
+          <a class="fire-button" href="#gameplay"><span class="cn">了解玩法</span><span class="en">See How It Plays</span></a>
+          <a class="btn secondary" href="PrivacyPolicy/index.html"><span class="cn">隐私政策</span><span class="en">Privacy Policy</span></a>
+        </div>
+        <div class="hero-notes" aria-label="Game highlights">
+          <span><strong>12</strong><small><span class="cn">个关卡</span><span class="en">Levels</span></small></span>
+          <span><strong>6</strong><small><span class="cn">个火球上限</span><span class="en">Fireballs Max</span></small></span>
+          <span><strong>∞</strong><small><span class="cn">重玩乐趣</span><span class="en">Replay Value</span></small></span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Burning Ball fireball approaching colorful balloons">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <img src="images/hero.png" alt="A glowing fireball approaching colorful balloons">
+      </div>
+    </section>
+
+    <section id="gameplay" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="cn">简单上手，细腻控制</span><span class="en">Easy to learn, precise to master</span></p>
+          <h2><span class="cn">你的倾斜，就是火球的重力</span><span class="en">Your tilt becomes the fireball's gravity</span></h2>
+        </div>
+        <p>
+          <span class="cn block">游戏会以设备水平朝上时作为中立位置。向哪个方向倾斜，火球就自然滚向哪个方向。</span>
+          <span class="en block">The game treats a face-up device as neutral. Tilt in any direction and the fireball naturally rolls that way.</span>
+        </p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card featured-card">
+          <span class="feature-icon tilt-icon" aria-hidden="true"></span>
+          <div>
+            <strong><span class="cn">体感倾斜控制</span><span class="en">Motion Tilt Control</span></strong>
+            <p><span class="cn">无需虚拟摇杆，利用设备运动传感器控制方向和速度，让火球像真实小球一样滚动。</span><span class="en">No virtual joystick. Device motion controls direction and speed so the fireball feels physical.</span></p>
+          </div>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon burst-icon" aria-hidden="true"></span>
+          <strong><span class="cn">瞬间燃爆</span><span class="en">Instant Burst</span></strong>
+          <p><span class="cn">火球接触气球时无需挤压过程，气球立即爆开，形成直接、连续的解压反馈。</span><span class="en">Balloons burst the moment the fireball touches them, creating immediate, satisfying feedback.</span></p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon split-icon" aria-hidden="true">×3</span>
+          <strong><span class="cn">彩色气球 ×3</span><span class="en">Color Balloon ×3</span></strong>
+          <p><span class="cn">撞到特殊彩色气球时，一个火球会分裂成三个，最多可同时出现六个火球。</span><span class="en">Hit a special color balloon to split one fireball into three, up to six at once.</span></p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon physics-icon" aria-hidden="true"></span>
+          <strong><span class="cn">真实碰撞</span><span class="en">Physical Collisions</span></strong>
+          <p><span class="cn">火球之间不会重叠，碰撞后会自然弹开。更多火球带来更密集的连锁爆破。</span><span class="en">Fireballs never overlap and bounce apart on contact, creating denser chain reactions.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="levels" class="section shell">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="cn">十二关，逐步升温</span><span class="en">Twelve levels, rising heat</span></p>
+          <h2><span class="cn">从第一颗洞，到最难 Pass 的关</span><span class="en">From the first hole to the hardest pass</span></h2>
+        </div>
+        <p>
+          <span class="cn block">每一关都从一个火球开始。障碍、洞口和气球阵型逐步变复杂，只有清除全部气球才算成功。</span>
+          <span class="en block">Every level begins with one fireball. Barriers, holes, and balloon formations grow harder, and only a full clear counts.</span>
+        </p>
+      </div>
+      <div class="level-track">
+        <article class="level-stage">
+          <span class="stage-number">01–03</span>
+          <div class="stage-art holes-one" aria-hidden="true"><i></i><i></i><i></i></div>
+          <strong><span class="cn">找到重力感觉</span><span class="en">Feel the Gravity</span></strong>
+          <p><span class="cn">从较少气球和小洞口开始，学习控制力度与刹停节奏。</span><span class="en">Start with fewer balloons and small holes while learning tilt and braking.</span></p>
+        </article>
+        <article class="level-stage">
+          <span class="stage-number">04–08</span>
+          <div class="stage-art holes-two" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <strong><span class="cn">穿过障碍阵</span><span class="en">Navigate the Barriers</span></strong>
+          <p><span class="cn">狭窄通道与更多洞口迫使你选择路线，特殊气球让局面突然升温。</span><span class="en">Narrow lanes and more holes demand a route, while split balloons raise the intensity.</span></p>
+        </article>
+        <article class="level-stage">
+          <span class="stage-number">09–11</span>
+          <div class="stage-art holes-three" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <strong><span class="cn">控制连锁反应</span><span class="en">Control the Chain Reaction</span></strong>
+          <p><span class="cn">火球数量、弹射方向和剩余气球位置相互影响，通关需要更稳定的手感。</span><span class="en">Fireball count, rebound direction, and remaining balloons interact, rewarding steady control.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="final-challenge" class="section shell final-section">
+      <div class="final-card">
+        <div class="final-copy">
+          <p class="eyebrow"><span class="cn">第 12 关 · 最难 Pass 的关</span><span class="en">Level 12 · The Hardest Pass</span></p>
+          <h2><span class="cn">洞口藏进气球阵，时间成为新的对手</span><span class="en">Holes hide inside the formation. Time becomes the new rival.</span></h2>
+          <p>
+            <span class="cn block">通过前十一关后，你才有资格进入最终挑战。洞口被安排在密集气球之间，稍微过度倾斜就可能失去最后一个火球。</span>
+            <span class="en block">Clear the first eleven levels to unlock the final challenge. Holes sit among dense balloons, and one aggressive tilt can cost the last fireball.</span>
+          </p>
+          <ul class="checklist">
+            <li><span class="cn">录屏开关默认关闭，开启后可记录完整挑战结果</span><span class="en">Recording is off by default and can capture the complete challenge result</span></li>
+            <li><span class="cn">成功或失败都会先显示结果，再结束录制</span><span class="en">Success or failure appears before recording ends</span></li>
+            <li><span class="cn">通关时间可提交 Game Center 排行榜</span><span class="en">Clear time can be submitted to the Game Center leaderboard</span></li>
+            <li><span class="cn">录像由你决定保存、分享或放弃</span><span class="en">You choose whether to save, share, or discard the recording</span></li>
+          </ul>
+        </div>
+        <div class="timer-panel" aria-label="Final challenge time preview">
+          <span class="timer-label"><span class="cn">挑战用时</span><span class="en">Challenge Time</span></span>
+          <strong>01:47.32</strong>
+          <div class="rank-line"><span>#12</span><span><span class="cn">全球排名</span><span class="en">Global Rank</span></span></div>
+          <div class="record-pill"><span class="record-dot"></span><span class="cn">可选录屏</span><span class="en">Optional Recording</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section shell">
+      <div class="privacy-band">
+        <div>
+          <p class="eyebrow"><span class="cn">清楚说明，放心游玩</span><span class="en">Clear choices, confident play</span></p>
+          <h2><span class="cn">游戏进度以本地保存为主</span><span class="en">Game progress stays primarily on your device</span></h2>
+          <p>
+            <span class="cn block">Burning Ball 不要求注册自营账号。游戏进度、控制设置和最佳成绩保存在设备上；广告由 Google AdMob 提供，排行榜由 Apple Game Center 提供。</span>
+            <span class="en block">Burning Ball does not require an account operated by us. Progress, controls, and best times stay on device; ads use Google AdMob and leaderboards use Apple Game Center.</span>
+          </p>
+        </div>
+        <ul class="privacy-list">
+          <li><span class="cn">拒绝跟踪不影响正常关卡</span><span class="en">Declining tracking does not block normal levels</span></li>
+          <li><span class="cn">最终挑战录屏由用户主动开启</span><span class="en">Final-challenge recording is user initiated</span></li>
+          <li><span class="cn">保存录像时才请求照片添加权限</span><span class="en">Photos add permission is requested only when saving</span></li>
+          <li><span class="cn">支持邮件由用户确认发送</span><span class="en">Support email is sent only after user confirmation</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="section shell">
+      <div class="section-head compact-head">
+        <div>
+          <p class="eyebrow"><span class="cn">常见问题</span><span class="en">Frequently Asked Questions</span></p>
+          <h2><span class="cn">开始滚动之前</span><span class="en">Before you start rolling</span></h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary><span class="cn">为什么火球不跟随倾斜方向？</span><span class="en">Why does the fireball not follow my tilt?</span></summary>
+          <p><span class="cn">进入关卡时请先把设备平稳地水平朝上，让游戏建立中立重力位置。避免在设备仍快速移动时开始。</span><span class="en">Start the level with the device steady and face-up so the game can establish a neutral gravity position.</span></p>
+        </details>
+        <details>
+          <summary><span class="cn">掉进洞里的火球还能回来吗？</span><span class="en">Can a fireball return after falling into a hole?</span></summary>
+          <p><span class="cn">普通情况下不能。部分符合条件的失败局可能提供自愿观看激励广告、恢复一个火球的机会，具体以应用内显示为准。</span><span class="en">Normally, no. Some eligible failures may offer an optional rewarded ad that restores one fireball, as shown in the app.</span></p>
+        </details>
+        <details>
+          <summary><span class="cn">前十一关可以录屏吗？</span><span class="en">Can I record the first eleven levels?</span></summary>
+          <p><span class="cn">游戏内录屏开关仅为第十二关最终挑战提供，默认关闭。你可以在挑战前主动开启。</span><span class="en">The in-game recording switch is available only for the Level 12 final challenge and is off by default.</span></p>
+        </details>
+        <details>
+          <summary><span class="cn">Burning Ball 会上传我的录像吗？</span><span class="en">Does Burning Ball upload my recordings?</span></summary>
+          <p><span class="cn">不会上传到我们自己的服务器。录制、保存和分享由 Apple 系统功能以及你的明确选择控制。</span><span class="en">Not to servers operated by us. Recording, saving, and sharing are controlled by Apple system features and your explicit choices.</span></p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <div>
+      <strong>Burning Ball</strong>
+      <p><span class="cn">由 Huizhou Yingsong Technology Co., Ltd. 开发</span><span class="en">Developed by Huizhou Yingsong Technology Co., Ltd.</span></p>
+    </div>
+    <div class="footer-links">
+      <a href="PrivacyPolicy/index.html"><span class="cn">隐私政策</span><span class="en">Privacy Policy</span></a>
+      <a href="UserAgreement/index.html"><span class="cn">用户协议</span><span class="en">Terms of Use</span></a>
+      <a href="mailto:zhtdeveloperapp@outlook.com?subject=Burning%20Ball%20Support"><span class="cn">联系我们</span><span class="en">Contact</span></a>
+    </div>
+    <p class="copyright">© 2026 Huizhou Yingsong Technology Co., Ltd. All rights reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
