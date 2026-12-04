@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support · 技术支持 — Santa Vlog</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('sv_lang');
+      const auto = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh-Hans' : 'en';
+      document.documentElement.lang = saved || auto;
+    })();
+    function toggleLang() {
+      const next = document.documentElement.lang === 'zh-Hans' ? 'en' : 'zh-Hans';
+      document.documentElement.lang = next;
+      localStorage.setItem('sv_lang', next);
+    }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Santa Vlog App Icon" />
+        <span class="brand-name" data-lang="zh">圣诞Vlog</span>
+        <span class="brand-name" data-lang="en">Santa Vlog</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-lang="zh">首页</a>
+        <a href="index.html" data-lang="en">Home</a>
+        <a href="privacy.html" data-lang="zh">隐私政策</a>
+        <a href="privacy.html" data-lang="en">Privacy</a>
+        <button class="lang-btn" onclick="toggleLang()">中文 / EN</button>
+      </nav>
+    </header>
+
+    <div data-lang="zh">
+      <div class="eyebrow">技术支持 · Support</div>
+      <h1>圣诞Vlog（Santa Vlog）使用指南与帮助</h1>
+      <p class="lead">支持 iPhone / iPad（iOS 17 及以上）与 Mac（macOS 14 及以上）。</p>
+
+      <div class="card">
+        <h2>快速手势指南</h2>
+        <p><span class="pill">顶部相机按钮一键开关</span>请保持手腕和指尖完整出现在摄像头视野内：</p>
+        <ul>
+          <li><strong>握拳（控制手 · 金色标记）</strong>：将粒子汇聚成 3D 圣诞树；保持握拳并上下左右移动，可连续 360° 绕树旋转或俯仰视角。</li>
+          <li><strong>张开手掌（控制手 · 金色标记）</strong>：让圣诞树瞬间绽放为璀璨星河，移动手掌可轻移视角。</li>
+          <li><strong>拇指与食指捏合（拍立得手 · 薄荷绿标记）</strong>：从星云中抓取并放大一张照片卡片；松开放下，再次捏合自动切换下一张。</li>
+          <li><strong>单手与无相机模式</strong>：单只手即可完成全部三种手势；不开相机时可直接使用底部「聚合 / 绽放 / 抓取照片 / 下一张」按钮并拖拽画面旋转。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>常见问题（FAQ）</h2>
+        <h3>Q1：如何导入自己的照片？删除后会返还名额吗？</h3>
+        <p>点击顶部「相册」图标 →「添加照片」（Mac 端还支持直接拖放图片文件）。免费版包含 3 个自定义照片名额与 6 张内置节日明信片（内置明信片不占名额）。删除已导入照片后，名额会立即释放。</p>
+
+        <h3>Q2：在 iPhone 购买的 Pro 或照片扩展包，能在 iPad 和 Mac 上使用吗？</h3>
+        <p>可以。使用同一 Apple 账户登录设备，打开「舞台设置 → 版本与内购」，点击底部的「恢复购买」即可跨 iPhone / iPad / Mac 免费同步恢复权益。</p>
+
+        <h3>Q3：为什么听不到背景音乐？</h3>
+        <p>请检查顶部扬声器图标是否处于静音状态，或在「舞台设置 → 音乐与音效」中调高背景音乐音量。在 iPhone / iPad 上，应用遵循系统静音拨片设置。</p>
+      </div>
+
+      <div class="card">
+        <h2>联系我们</h2>
+        <p>如遇到任何问题、闪退反馈或功能建议，欢迎在我们的 GitHub 仓库提交 Issue，或发送邮件至技术支持团队：</p>
+        <ul>
+          <li><strong>开发团队</strong>：惠州市盈松科技有限公司（Huizhou Yingsong Technology Co., Ltd.）</li>
+          <li><strong>隐私相关</strong>：请参阅 <a href="privacy.html">隐私政策</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-lang="en">
+      <div class="eyebrow">Support &amp; Help Center</div>
+      <h1>Santa Vlog Support</h1>
+      <p class="lead">Compatible with iPhone &amp; iPad (iOS/iPadOS 17+) and Mac (macOS 14+).</p>
+
+      <div class="card">
+        <h2>Hand Gesture Quick Guide</h2>
+        <p><span class="pill">One-Tap Camera Toggle</span>Tap the camera icon in the top bar and keep your wrists and fingertips visible:</p>
+        <ul>
+          <li><strong>Close into a Fist (Stage hand · gold)</strong>: Gather particles into a glowing 3D Christmas tree. Move your closed fist horizontally or vertically to orbit and tilt around the tree.</li>
+          <li><strong>Open Your Palm (Stage hand · gold)</strong>: Bloom the tree into a sparkling starlight galaxy and gently shift the camera viewpoint.</li>
+          <li><strong>Pinch Thumb &amp; Index Finger (Polaroid hand · mint)</strong>: Pull a photo card into center spotlight while the other hand continues controlling the scene. Release and pinch again for the next photo.</li>
+          <li><strong>One-Hand &amp; Touch/Mouse Mode</strong>: All three gestures work with a single hand. With the camera off, use the bottom dock buttons (Gather, Scatter, Pick photo, Next) and drag to orbit.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+        <h3>Q1: How do photo slots work?</h3>
+        <p>Open <strong>Album → Add photos</strong> (on Mac you can also drag and drop image files). The free edition includes 3 custom photo slots plus 6 built-in vintage holiday postcards (which use zero slots). Deleting any imported photo immediately frees its slot.</p>
+
+        <h3>Q2: Can I restore purchases across iPhone, iPad, and Mac?</h3>
+        <p>Yes! Both “Photo Expansion (+20)” and “Christmas Pro” are universal non-consumable purchases. Sign in with the same Apple Account, open <strong>Stage settings → Editions &amp; purchases</strong>, and tap <strong>Restore purchases</strong>.</p>
+
+        <h3>Q3: Why is there no background music?</h3>
+        <p>Check the speaker icon in the top toolbar and verify volume sliders in <strong>Stage settings → Audio</strong>. On iPhone and iPad, Santa Vlog respects the hardware Silent Mode switch.</p>
+      </div>
+
+      <div class="card">
+        <h2>Contact Us</h2>
+        <p>For bug reports, purchase help, or feature suggestions, please open an issue on our GitHub repository or contact our team:</p>
+        <ul>
+          <li><strong>Developer</strong>: Huizhou Yingsong Technology Co., Ltd.</li>
+          <li><strong>Privacy</strong>: Read our <a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 Huizhou Yingsong Technology Co., Ltd.</span>
+      <span><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>

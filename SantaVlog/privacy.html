@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · 隐私政策 — Santa Vlog</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('sv_lang');
+      const auto = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh-Hans' : 'en';
+      document.documentElement.lang = saved || auto;
+    })();
+    function toggleLang() {
+      const next = document.documentElement.lang === 'zh-Hans' ? 'en' : 'zh-Hans';
+      document.documentElement.lang = next;
+      localStorage.setItem('sv_lang', next);
+    }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Santa Vlog App Icon" />
+        <span class="brand-name" data-lang="zh">圣诞Vlog</span>
+        <span class="brand-name" data-lang="en">Santa Vlog</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-lang="zh">首页</a>
+        <a href="index.html" data-lang="en">Home</a>
+        <a href="support.html" data-lang="zh">技术支持</a>
+        <a href="support.html" data-lang="en">Support</a>
+        <button class="lang-btn" onclick="toggleLang()">中文 / EN</button>
+      </nav>
+    </header>
+
+    <div data-lang="zh">
+      <div class="eyebrow">隐私政策 · Privacy Policy</div>
+      <h1>圣诞Vlog（Santa Vlog）隐私政策</h1>
+      <p class="lead">生效日期：2026 年 12 月 4 日 · 开发者：惠州市盈松科技有限公司（Huizhou Yingsong Technology Co., Ltd.）</p>
+
+      <div class="card">
+        <h2>1. 我们如何保护你的隐私</h2>
+        <p>我们高度重视你的个人隐私。圣诞Vlog（Santa Vlog）遵循数据最小化原则：核心的 3D 手势追踪、照片导入与管理、以及音频偏好设置均在你的设备本地完成，我们不会设立账号体系，也不会将你的照片或摄像头画面上传至任何开发者服务器。</p>
+      </div>
+
+      <div class="card">
+        <h2>2. 相机与本机手势识别</h2>
+        <p>当你主动开启「相机手势控制」时，应用会调用设备前置或默认摄像头，并通过苹果原生 <strong>Vision</strong> 框架在设备本地实时识别手部关键点（握拳、张开手掌、捏合）。</p>
+        <ul>
+          <li>所有视频帧仅在内存中瞬时处理，<strong>不会被录制、保存到本地相册或上传至任何服务器</strong>。</li>
+          <li>你可以随时点击顶部相机按钮或在系统设置中关闭相机权限，使用底部触控/鼠标按钮操控全部场景。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. 照片相册与本地存储</h2>
+        <p>你通过系统照片选择器或文件选择导入的自定义照片，会被自动压缩并仅保存在你设备本机的应用沙盒目录（Application Support）中，用于渲染 3D 圣诞树拍立得挂饰。</p>
+        <ul>
+          <li>你的照片<strong>绝不会上传至我们的服务器或与第三方共享</strong>。</li>
+          <li>在应用内「照片相册」中删除单张照片、点击「全部清空」或卸载应用，相关图片文件会立即从本机彻底删除。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. 偏好设置（UserDefaults）</h2>
+        <p>应用使用系统 <code>UserDefaults</code> 在本机保存你的界面偏好（例如自定义节日祝福语、所选圣诞树主题、音量与曲目设置、画中画预览开关及内购状态缓存提示），这些信息仅限本应用本地读取，不会用于跨应用追踪。</p>
+      </div>
+
+      <div class="card">
+        <h2>5. 苹果应用内购买（StoreKit 2）</h2>
+        <p>「照片扩展包 (+20 张)」与「圣诞尊享版 Pro」均为一次性买断的非消耗型内购，支付与凭证验证完全由 Apple App Store（StoreKit 2）处理。我们不会收集、存储或接触你的银行卡号、账单地址或 Apple 账户密码。</p>
+      </div>
+
+      <div class="card">
+        <h2>6. 第三方广告服务（仅限 iOS / iPadOS 免费版）</h2>
+        <p>在 iPhone 与 iPad 的免费版中，我们集成了 <strong>Google AdMob（Google Mobile Ads SDK）</strong> 展示横幅广告、插页式广告及由你主动点击触发的激励视频广告。macOS 版本与已解锁 <strong>圣诞尊享版 Pro</strong> 的设备均不会展示任何广告。</p>
+        <ul>
+          <li>Google AdMob 可能会按照其隐私政策收集设备标识符（IDFA，仅在你通过 Apple ATT 授权后）、IP 地址、广告互动与诊断日志，用于提供广告展示、频次控制、反作弊与效果衡量。</li>
+          <li>你可以随时在 iOS 系统「设置 → 隐私与安全性 → 跟踪」或应用内「舞台设置 → 跟踪权限设置 / 广告隐私选项（UMP）」中管理你的广告与隐私偏好。</li>
+          <li>详见 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> 与 <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob 数据使用说明</a>。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. 未成年人保护与联系我们</h2>
+        <p>本应用不主动收集任何儿童的个人身份信息。如你对本隐私政策有任何疑问、建议或数据相关请求，请通过 <a href="support.html">技术支持页面</a> 联系我们，我们将在合理时间内及时回复。</p>
+      </div>
+    </div>
+
+    <div data-lang="en">
+      <div class="eyebrow">Privacy Policy</div>
+      <h1>Santa Vlog Privacy Policy</h1>
+      <p class="lead">Effective Date: December 4, 2026 · Developer: Huizhou Yingsong Technology Co., Ltd.</p>
+
+      <div class="card">
+        <h2>1. Overview</h2>
+        <p>Your privacy matters to us. Santa Vlog is designed with a local-first architecture: hand gesture recognition, photo storage, and audio preferences run on your device. We do not require user accounts and do not upload your photographs or camera feed to developer servers.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Camera &amp; On-Device Hand Tracking</h2>
+        <p>When you enable Camera control, Santa Vlog accesses your camera and uses Apple’s on-device <strong>Vision</strong> framework to detect hand landmarks (fist, open palm, and pinch gestures).</p>
+        <ul>
+          <li>Camera frames are processed strictly in memory on your device and are <strong>never recorded, saved, or transmitted</strong> to any server.</li>
+          <li>You can turn off the camera at any time from the top toolbar or system settings and use touch or mouse controls instead.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Photos &amp; Local Storage</h2>
+        <p>Photographs you choose to import are resized and stored exclusively inside the app’s local Application Support sandbox directory on your device to display on the 3D Christmas tree.</p>
+        <ul>
+          <li>Your photos are <strong>never uploaded to our servers or shared with third parties</strong>.</li>
+          <li>Deleting a photo in the Album sheet, choosing “Clear all”, or uninstalling the app permanently removes those files from your device.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Local Preferences (UserDefaults)</h2>
+        <p>We use Apple’s <code>UserDefaults</code> solely to persist app settings on your device—such as your custom greeting, selected tree theme, music/SFX volume, camera preview toggle, and StoreKit entitlement sync hints.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. In-App Purchases (Apple StoreKit 2)</h2>
+        <p>One-time non-consumable purchases (“Photo Expansion +20” and “Christmas Pro”) are processed entirely by Apple via StoreKit 2. We never receive or store your payment card details or Apple Account credentials.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Advertising (iOS &amp; iPadOS Free Edition Only)</h2>
+        <p>The free edition on iPhone and iPad integrates <strong>Google AdMob (Google Mobile Ads SDK)</strong> to display banner ads, occasional interstitial ads, and optional rewarded video ads. The macOS edition and users who unlock <strong>Christmas Pro</strong> experience zero ads.</p>
+        <ul>
+          <li>In accordance with Google’s policies, AdMob may collect device identifiers (IDFA only if you grant Apple App Tracking Transparency permission), IP address, ad interaction data, and diagnostics for ad delivery, fraud prevention, and measurement.</li>
+          <li>You can manage tracking and consent choices anytime in iOS Settings or inside the app under <strong>Stage settings → Tracking permission / Ad privacy choices</strong>.</li>
+          <li>Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Data Disclosure</a>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. Children’s Privacy &amp; Contact</h2>
+        <p>Santa Vlog does not knowingly collect personal information from children. If you have any questions regarding this Privacy Policy, please reach out via our <a href="support.html">Support page</a>.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 Huizhou Yingsong Technology Co., Ltd.</span>
+      <span><a href="index.html">Home</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
